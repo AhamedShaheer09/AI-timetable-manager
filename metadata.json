@@ -1,0 +1,5 @@
+{
+  "name": "SmartDesk",
+  "description": "An intelligent timetable management app that uses Gemini to extract schedule information from an uploaded image. Users can then view, add, edit, and delete timetable entries in a clean, modern interface.",
+  "requestFramePermissions": []
+}
